@@ -1,0 +1,25 @@
+# Passive Reconnaissance
+
+whois example.com
+
+nslookup example.com
+
+dig example.com
+
+dig MX example.com
+
+dig NS example.com
+
+# Active Reconnaissance
+
+nmap -sS example.com
+
+nmap -A example.com
+
+nmap -sV example.com
+
+nmap -O example.com
+
+nmap -Pn example.com
+
+nmap -p- example.com
